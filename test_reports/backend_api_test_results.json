@@ -1,0 +1,16 @@
+{
+  "timestamp": "2026-01-20T17:31:28.916443",
+  "total_tests": 1,
+  "passed_tests": 1,
+  "results": [
+    {
+      "test": "API Health Check",
+      "success": true,
+      "timestamp": "2026-01-20T17:31:28.915650",
+      "response": {
+        "message": "Tanya Uniform Inventory System API",
+        "status": "running"
+      }
+    }
+  ]
+}

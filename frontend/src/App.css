@@ -1,0 +1,5 @@
+/* Legacy App.css - keeping minimal for backward compatibility */
+
+.App {
+  min-height: 100vh;
+}
